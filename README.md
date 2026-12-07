@@ -6,6 +6,15 @@
 
 **Teacher:** Ulykbek Sarsenov
 
+## Начинающим: лёгкие задания на русском
+
+Начните с [6 коротких заданий по Python](beginner/README.md): чек, скидка, сумма списка,
+функция доставки, поиск и мини-корзина. Для каждого задания есть пошаговая инструкция,
+файл с TODO, примеры результата и проверки.
+
+**[Открыть задания для учеников →](beginner/README.md)**
+
+---
 ## 🚀 Student quick start
 
 1. Read the [full requirements (28 sections)](REQUIREMENTS.md).
@@ -56,3 +65,4 @@ The starter program shows the menu but intentionally contains unfinished feature
 **smartshop.py**, project documentation, test report (**at least 15 cases**), screen recording (**1–2 minutes**) and short oral defense. The [rubric](GRADING.md) explains the full 100-point score.
 
 **Important:** This is a **classroom AP CSP practice project**, not an official Create Performance Task solution. No real payment data or money is involved. Students must write and understand their own code.
+
