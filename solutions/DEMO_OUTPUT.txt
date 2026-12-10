@@ -1,0 +1,224 @@
+SmartShop: actual terminal output with scripted menu input.
+Input answers, in order: ['1', '2', 'mixer', '3', '7', '2', '3', '8', '1', '5', '6', '4500', 'Education', '4', '7', '1', '5', '3', '7', '1', '7', 'Dana', '15000', ' student10 ', 'yes', '8', '1', '0']
+
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: ID 1: Laptop | 250 000.00 KZT | Stock: 5 | Electronics
+ID 2: Headphones | 15 000.00 KZT | Stock: 12 | Electronics
+ID 3: Keyboard | 12 000.00 KZT | Stock: 8 | Accessories
+ID 4: Mouse | 8 000.00 KZT | Stock: 15 | Accessories
+ID 5: Backpack | 20 000.00 KZT | Stock: 7 | Education
+ID 6: Notebook | 2 500.00 KZT | Stock: 30 | Education
+ID 7: Controller | 3 500.00 KZT | Stock: 25 | Education
+ID 8: Mixer | 4 500.00 KZT | Stock: 23 | Education
+ID 9: Desk Lamp | 14 000.00 KZT | Stock: 0 (OUT OF STOCK) | Accessories
+ID 10: Pen Set | 1 500.00 KZT | Stock: 20 | Education
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Search by name/category: ID 8: Mixer | 4 500.00 KZT | Stock: 23 | Education
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Product ID: Quantity to add: Added: Controller x 2.
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Product ID: Quantity to add: Added: Mixer x 1.
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: 
+SHOPPING CART
+ID 7: Controller x 2 = 7 000.00 KZT
+ID 8: Mixer x 1 = 4 500.00 KZT
+Subtotal before discounts: 11 500.00 KZT
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Maximum price for ONE item in KZT: Category (Electronics / Accessories / Education): Suitable products (price for one item, delivery not included):
+ID 10: Pen Set | 1 500.00 KZT | Stock: 20 | Education
+ID 6: Notebook | 2 500.00 KZT | Stock: 30 | Education
+ID 7: Controller | 3 500.00 KZT | Stock: 25 | Education
+ID 8: Mixer | 4 500.00 KZT | Stock: 23 | Education
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Product ID: Quantity to remove: Removed quantity: 1.
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: 
+SHOPPING CART
+ID 7: Controller x 1 = 3 500.00 KZT
+ID 8: Mixer x 1 = 4 500.00 KZT
+Subtotal before discounts: 8 000.00 KZT
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Product ID: Quantity to add: Added: Controller x 1.
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Customer name: Your budget in KZT: Promo code (Enter to skip): 
+SHOPPING CART
+ID 7: Controller x 2 = 7 000.00 KZT
+ID 8: Mixer x 1 = 4 500.00 KZT
+Subtotal before discounts: 11 500.00 KZT
+Discount: 10% (-1 150.00 KZT)
+Delivery: 1 500.00 KZT
+Amount to pay: 11 850.00 KZT
+Confirm purchase (yes/no): 
+SMARTSHOP - ORDER #1001
+Date: 2026-12-10 15:07:28
+Customer: Dana
+Controller: 3 500.00 KZT x 2 = 7 000.00 KZT
+Mixer: 4 500.00 KZT x 1 = 4 500.00 KZT
+Subtotal: 11 500.00 KZT
+Discount 10%: -1 150.00 KZT
+Delivery: 1 500.00 KZT
+TOTAL: 11 850.00 KZT
+Budget: 15 000.00 KZT
+Remaining: 3 150.00 KZT
+PAYMENT SUCCESSFUL (simulation)
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: 
+SMARTSHOP - ORDER #1001
+Date: 2026-12-10 15:07:28
+Customer: Dana
+Controller: 3 500.00 KZT x 2 = 7 000.00 KZT
+Mixer: 4 500.00 KZT x 1 = 4 500.00 KZT
+Subtotal: 11 500.00 KZT
+Discount 10%: -1 150.00 KZT
+Delivery: 1 500.00 KZT
+TOTAL: 11 850.00 KZT
+Budget: 15 000.00 KZT
+Remaining: 3 150.00 KZT
+PAYMENT SUCCESSFUL (simulation)
+Completed orders: 1
+Total sales: 11 850.00 KZT
+Total discounts: 1 150.00 KZT
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: ID 1: Laptop | 250 000.00 KZT | Stock: 5 | Electronics
+ID 2: Headphones | 15 000.00 KZT | Stock: 12 | Electronics
+ID 3: Keyboard | 12 000.00 KZT | Stock: 8 | Accessories
+ID 4: Mouse | 8 000.00 KZT | Stock: 15 | Accessories
+ID 5: Backpack | 20 000.00 KZT | Stock: 7 | Education
+ID 6: Notebook | 2 500.00 KZT | Stock: 30 | Education
+ID 7: Controller | 3 500.00 KZT | Stock: 23 | Education
+ID 8: Mixer | 4 500.00 KZT | Stock: 22 | Education
+ID 9: Desk Lamp | 14 000.00 KZT | Stock: 0 (OUT OF STOCK) | Accessories
+ID 10: Pen Set | 1 500.00 KZT | Stock: 20 | Education
+
+===== SMARTSHOP ONLINE STORE =====
+1. Show products
+2. Search products
+3. Add product to cart
+4. Remove product from cart
+5. Show shopping cart
+6. Recommend products
+7. Checkout
+8. Purchase history
+0. Exit
+Select an option: Goodbye!

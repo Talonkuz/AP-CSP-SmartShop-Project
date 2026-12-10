@@ -16,6 +16,16 @@
 
 [Готовые решения шести упражнений и объяснение кода](beginner/solutions/README.md)
 
+## Полный SmartShop: готовая программа и разбор
+
+[Открыть полный проект](solutions/README.md) ·
+[Скачать или посмотреть smartshop.py](solutions/smartshop.py) ·
+[Объяснение кода на русском](solutions/EXPLANATIONS_RU.md)
+
+Полное решение с корзиной, скидками, рекомендациями, оформлением заказа и историей.
+Включает товары Controller и Mixer из последней версии ученика.
+[Проверка: 36 тестов](solutions/TEST_REPORT.md).
+
 ---
 ## 🚀 Student quick start
 
@@ -67,5 +77,6 @@ The starter program shows the menu but intentionally contains unfinished feature
 **smartshop.py**, project documentation, test report (**at least 15 cases**), screen recording (**1–2 minutes**) and short oral defense. The [rubric](GRADING.md) explains the full 100-point score.
 
 **Important:** This is a **classroom AP CSP practice project**, not an official Create Performance Task solution. No real payment data or money is involved. Students must write and understand their own code.
+
 
 
