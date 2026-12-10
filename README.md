@@ -14,6 +14,8 @@
 
 **[Открыть задания для учеников →](beginner/README.md)**
 
+[Готовые решения шести упражнений и объяснение кода](beginner/solutions/README.md)
+
 ---
 ## 🚀 Student quick start
 
@@ -65,4 +67,5 @@ The starter program shows the menu but intentionally contains unfinished feature
 **smartshop.py**, project documentation, test report (**at least 15 cases**), screen recording (**1–2 minutes**) and short oral defense. The [rubric](GRADING.md) explains the full 100-point score.
 
 **Important:** This is a **classroom AP CSP practice project**, not an official Create Performance Task solution. No real payment data or money is involved. Students must write and understand their own code.
+
 

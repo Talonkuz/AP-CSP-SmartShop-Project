@@ -1,0 +1,18 @@
+SmartShop beginner solutions — verification report
+Command: python -m unittest discover -s tests -v
+Required README scenarios: 22 (3 + 3 + 3 + 3 + 5 + 5).
+Organization: 6 unittest methods, with one subTest per scenario.
+Checks include real script variables, printed results, function returns,
+and preserving the original search catalog.
+
+test_01_receipt_three_cases (test_solutions.BeginnerSolutionTests.test_01_receipt_three_cases) ... ok
+test_02_discount_three_cases (test_solutions.BeginnerSolutionTests.test_02_discount_three_cases) ... ok
+test_03_total_three_cases (test_solutions.BeginnerSolutionTests.test_03_total_three_cases) ... ok
+test_04_delivery_three_cases (test_solutions.BeginnerSolutionTests.test_04_delivery_three_cases) ... ok
+test_05_search_five_cases_and_unchanged_catalog (test_solutions.BeginnerSolutionTests.test_05_search_five_cases_and_unchanged_catalog) ... ok
+test_06_cart_five_cases (test_solutions.BeginnerSolutionTests.test_06_cart_five_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK
