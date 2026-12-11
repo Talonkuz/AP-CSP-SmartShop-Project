@@ -16,6 +16,15 @@
 
 [Готовые решения шести упражнений и объяснение кода](beginner/solutions/README.md)
 
+## Следующий уровень: 12 заданий для учеников
+
+**[Открыть SmartShop: уровень 2 →](intermediate/README.md)**
+
+10 основных заданий на 100 учебных баллов и 2 дополнительных: отчёты о складе,
+фильтрация, поиск по словам, корзина, чек, промокоды, доставка, подбор по бюджету,
+продажи, пополнение, JSON и сравнение цен. В каждой папке — условия на русском,
+стартовый код с TODO и готовые проверки. Ориентир: 7–9 уроков по 40 минут.
+
 ## Полный SmartShop: готовая программа и разбор
 
 [Открыть полный проект](solutions/README.md) ·
@@ -77,6 +86,7 @@ The starter program shows the menu but intentionally contains unfinished feature
 **smartshop.py**, project documentation, test report (**at least 15 cases**), screen recording (**1–2 minutes**) and short oral defense. The [rubric](GRADING.md) explains the full 100-point score.
 
 **Important:** This is a **classroom AP CSP practice project**, not an official Create Performance Task solution. No real payment data or money is involved. Students must write and understand their own code.
+
 
 
 
